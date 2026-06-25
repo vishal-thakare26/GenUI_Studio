@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Show, UserButton } from "@clerk/nextjs";
 
 export default function NavHeader(): React.ReactElement {
   return (
@@ -42,30 +43,52 @@ export default function NavHeader(): React.ReactElement {
           </span>
         </Link>
 
-        {/* Navigation Links */}
-        <div className="flex items-center gap-1">
-          <Link
-            href="/generate"
-            className="nav-link px-3 py-2 transition-colors"
-            style={{
-              fontSize: "var(--text-body-md-size)",
-              color: "var(--color-text-secondary)",
-              borderRadius: "var(--radius-md)",
-            }}
-          >
-            Generate
-          </Link>
-          <Link
-            href="/history"
-            className="nav-link px-3 py-2 transition-colors"
-            style={{
-              fontSize: "var(--text-body-md-size)",
-              color: "var(--color-text-secondary)",
-              borderRadius: "var(--radius-md)",
-            }}
-          >
-            History
-          </Link>
+        {/* Navigation Links & Auth */}
+        <div className="flex items-center gap-4">
+          <div className="flex items-center gap-1">
+            <Link
+              href="/generate"
+              className="nav-link px-3 py-2 transition-colors"
+              style={{
+                fontSize: "var(--text-body-md-size)",
+                color: "var(--color-text-secondary)",
+                borderRadius: "var(--radius-md)",
+              }}
+            >
+              Generate
+            </Link>
+            <Link
+              href="/history"
+              className="nav-link px-3 py-2 transition-colors"
+              style={{
+                fontSize: "var(--text-body-md-size)",
+                color: "var(--color-text-secondary)",
+                borderRadius: "var(--radius-md)",
+              }}
+            >
+              History
+            </Link>
+          </div>
+          
+          <div className="flex items-center border-l pl-4" style={{ borderColor: 'var(--color-border-muted)' }}>
+            <Show when="signed-out">
+              <Link
+                href="/sign-in"
+                className="px-4 py-2 font-medium transition-colors hover:opacity-90"
+                style={{
+                  backgroundColor: "var(--color-accent-default)",
+                  color: "var(--color-text-inverse)",
+                  borderRadius: "var(--radius-md)",
+                  fontSize: "var(--text-body-md-size)"
+                }}
+              >
+                Sign In
+              </Link>
+            </Show>
+            <Show when="signed-in">
+              <UserButton />
+            </Show>
+          </div>
         </div>
       </nav>
     </header>

@@ -6,7 +6,7 @@ Update this file after every meaningful implementation change.
 
 ## Current Phase
 
-- Implementation in progress — Unit 1 complete
+- Implementation in progress — Unit 2 complete
 
 ---
 
@@ -34,20 +34,20 @@ Update this file after every meaningful implementation change.
 - [PLANNING] Produced `ai-workflow-rules.md`
 - [PLANNING] Produced `ui-context.md` with full color token system, typography scale, and border radius scale
 - [Unit 1] Project Scaffold & Design System — Next.js 16 App Router with TypeScript `strict: true`, Tailwind CSS v4, `/styles/tokens.css` with all CSS custom properties, Space Grotesk + Geist + Geist Mono fonts, root layout with nav header shell, empty `/generate` and `/history` page shells, full folder structure matching architecture.md
+- [Unit 2] Authentication — Set up Clerk, configured `.env.local`, added `<ClerkProvider>` to layout with dark theme, protected routes via `proxy.ts`, added `sign-in`/`sign-up` pages, updated header with Clerk UI.
 
 ---
 
 ## In Progress
 
-- Nothing — Unit 1 complete, ready for Unit 2
+- Nothing — Unit 2 complete, ready for Unit 3
 
 ---
 
 ## Next Up
 
-1. Set up Clerk — install SDK, configure `middleware.ts` to protect `/generate`, `/history`, `/api/generate`, `/api/history`, `/api/usage`
-3. Set up MongoDB connection in `/lib/db` — define `usage` and `generations` collection schemas
-4. Implement `/lib/rate-limit` — quota check and increment logic, keyed on `(userId, date)` UTC
+1. Set up MongoDB connection in `/lib/db` — define `usage` and `generations` collection schemas
+2. Implement `/lib/rate-limit` — quota check and increment logic, keyed on `(userId, date)` UTC
 5. Implement `/lib/ai` — Gemini client, prompt template builder, few-shot accessible-pattern library
 6. Implement `/app/api/generate` route — auth check → quota check → Gemini call → quota increment → return code
 7. Implement `/app/api/history` — GET (list saved) and POST (save a generation)
