@@ -6,13 +6,13 @@ Update this file after every meaningful implementation change.
 
 ## Current Phase
 
-- Implementation in progress — Unit 4 complete
+- Implementation in progress — Unit 5 complete
 
 ---
 
 ## Current Goal
 
-- Implement Generation Backend (Unit 4)
+- Implement Live Preview & Wired Generate Flow (Unit 5)
 
 ---
 
@@ -37,12 +37,13 @@ Update this file after every meaningful implementation change.
 - [Unit 2] Authentication — Set up Clerk, configured `.env.local`, added `<ClerkProvider>` to layout with dark theme, protected routes via `proxy.ts`, added `sign-in`/`sign-up` pages, updated header with Clerk UI.
 - [Unit 3] Generate Page Form UI — Created `types/index.ts`, built UI primitives (TextArea, Select, Button) matching design tokens, implemented `<GenerateForm />` with local state, and integrated it into `/generate` page.
 - [Unit 4] Generation Backend — Configured MongoDB client and usage tracking, implemented Gemini AI pipeline with strict accessibility patterns, and built `/api/generate` route orchestrating auth, quota checks, and AI generation.
+- [Unit 5] Live Preview & Wired Generate Flow — Integrated `@codesandbox/sandpack-react` for live preview with Tailwind CDN injection, wired `<GenerateForm />` to the backend API, and implemented loading, error, and `aria-live` accessibility states.
 
 ---
 
 ## In Progress
 
-- Nothing — Unit 4 complete, ready for Unit 5
+- Nothing — Unit 5 complete, ready for Unit 6
 
 ---
 
@@ -50,8 +51,6 @@ Update this file after every meaningful implementation change.
 
 7. Implement `/app/api/history` — GET (list saved) and POST (save a generation)
 8. Implement `/app/api/usage` — GET remaining quota for the current user
-9. Wire Generate form to `/api/generate` and handle loading states
-10. Wire Sandpack preview pane — render generated code in isolated iframe after successful generation
 11. Add Export actions — copy to clipboard, download as `.jsx` file
 12. Add Save action — POST to `/api/history`, independent of export
 13. Build History page — list saved generations, re-copy and re-download per entry
