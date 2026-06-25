@@ -8,3 +8,13 @@ export interface GenerationRequest {
   componentType: ComponentType;
   theme?: Theme;
 }
+
+export interface UsageRecord {
+  userId: string;
+  date: string;
+  count: number;
+}
+
+export interface GenerationResult {
+  code: string;
+}

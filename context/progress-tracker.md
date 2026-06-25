@@ -6,13 +6,13 @@ Update this file after every meaningful implementation change.
 
 ## Current Phase
 
-- Implementation in progress — Unit 3 complete
+- Implementation in progress — Unit 4 complete
 
 ---
 
 ## Current Goal
 
-- Implement Generate Page Form UI (Unit 3)
+- Implement Generation Backend (Unit 4)
 
 ---
 
@@ -36,26 +36,21 @@ Update this file after every meaningful implementation change.
 - [Unit 1] Project Scaffold & Design System — Next.js 16 App Router with TypeScript `strict: true`, Tailwind CSS v4, `/styles/tokens.css` with all CSS custom properties, Space Grotesk + Geist + Geist Mono fonts, root layout with nav header shell, empty `/generate` and `/history` page shells, full folder structure matching architecture.md
 - [Unit 2] Authentication — Set up Clerk, configured `.env.local`, added `<ClerkProvider>` to layout with dark theme, protected routes via `proxy.ts`, added `sign-in`/`sign-up` pages, updated header with Clerk UI.
 - [Unit 3] Generate Page Form UI — Created `types/index.ts`, built UI primitives (TextArea, Select, Button) matching design tokens, implemented `<GenerateForm />` with local state, and integrated it into `/generate` page.
+- [Unit 4] Generation Backend — Configured MongoDB client and usage tracking, implemented Gemini AI pipeline with strict accessibility patterns, and built `/api/generate` route orchestrating auth, quota checks, and AI generation.
 
 ---
 
 ## In Progress
 
-- Nothing — Unit 3 complete, ready for Unit 4
+- Nothing — Unit 4 complete, ready for Unit 5
 
 ---
 
 ## Next Up
 
-1. Set up MongoDB connection in `/lib/db` — define `usage` and `generations` collection schemas
-
-1. Set up MongoDB connection in `/lib/db` — define `usage` and `generations` collection schemas
-2. Implement `/lib/rate-limit` — quota check and increment logic, keyed on `(userId, date)` UTC
-5. Implement `/lib/ai` — Gemini client, prompt template builder, few-shot accessible-pattern library
-6. Implement `/app/api/generate` route — auth check → quota check → Gemini call → quota increment → return code
 7. Implement `/app/api/history` — GET (list saved) and POST (save a generation)
 8. Implement `/app/api/usage` — GET remaining quota for the current user
-9. Build the Generate page UI — prompt input, style selector, component type selector, theme selector, Generate button
+9. Wire Generate form to `/api/generate` and handle loading states
 10. Wire Sandpack preview pane — render generated code in isolated iframe after successful generation
 11. Add Export actions — copy to clipboard, download as `.jsx` file
 12. Add Save action — POST to `/api/history`, independent of export
