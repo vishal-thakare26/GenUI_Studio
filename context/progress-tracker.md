@@ -6,13 +6,13 @@ Update this file after every meaningful implementation change.
 
 ## Current Phase
 
-- Implementation in progress — Unit 5 complete
+- Implementation in progress — Unit 6 complete
 
 ---
 
 ## Current Goal
 
-- Implement Live Preview & Wired Generate Flow (Unit 5)
+- Implement Export Actions (Unit 6)
 
 ---
 
@@ -38,12 +38,13 @@ Update this file after every meaningful implementation change.
 - [Unit 3] Generate Page Form UI — Created `types/index.ts`, built UI primitives (TextArea, Select, Button) matching design tokens, implemented `<GenerateForm />` with local state, and integrated it into `/generate` page.
 - [Unit 4] Generation Backend — Configured MongoDB client and usage tracking, implemented Gemini AI pipeline with strict accessibility patterns, and built `/api/generate` route orchestrating auth, quota checks, and AI generation.
 - [Unit 5] Live Preview & Wired Generate Flow — Integrated `@codesandbox/sandpack-react` for live preview with Tailwind CDN injection, wired `<GenerateForm />` to the backend API, and implemented loading, error, and `aria-live` accessibility states.
+- [Unit 6] Export Actions — Implemented native client-side `Clipboard API` (Copy) and `Blob URL API` (Download .jsx), integrated perfectly into `<GenerateForm />` output view alongside the raw code blocks.
 
 ---
 
 ## In Progress
 
-- Nothing — Unit 5 complete, ready for Unit 6
+- Nothing — Unit 6 complete, ready for Unit 7
 
 ---
 
@@ -51,9 +52,8 @@ Update this file after every meaningful implementation change.
 
 7. Implement `/app/api/history` — GET (list saved) and POST (save a generation)
 8. Implement `/app/api/usage` — GET remaining quota for the current user
-11. Add Export actions — copy to clipboard, download as `.jsx` file
-12. Add Save action — POST to `/api/history`, independent of export
-13. Build History page — list saved generations, re-copy and re-download per entry
+9. Add Save action — POST to `/api/history`, independent of export
+10. Build History page — list saved generations, re-copy and re-download per entry
 14. Apply `ui-context.md` token system — wire CSS custom properties, Space Grotesk + Geist fonts, border radius scale
 
 ---

@@ -6,6 +6,7 @@ import { Select } from "@/components/ui/Select";
 import { Button } from "@/components/ui/Button";
 import { GenerationRequest, DesignStyle, ComponentType, Theme } from "@/types";
 import { SandpackPreview } from "@/components/preview";
+import { ExportActions } from "./ExportActions";
 
 const STYLE_OPTIONS = [
   { value: "flat", label: "Flat Design" },
@@ -142,9 +143,12 @@ export function GenerateForm() {
           </div>
 
           <div className="flex flex-col gap-2">
-            <h2 className="text-[var(--text-heading-md-size)] font-semibold text-[var(--color-text-primary)]">
-              Raw Code
-            </h2>
+            <div className="flex flex-row items-center justify-between">
+              <h2 className="text-[var(--text-heading-md-size)] font-semibold text-[var(--color-text-primary)]">
+                Raw Code
+              </h2>
+              <ExportActions code={generatedCode} />
+            </div>
             <div className="p-4 rounded-[var(--radius-lg)] bg-[var(--color-bg-surface-overlay)] border border-[var(--color-border-default)] overflow-x-auto">
               <pre>
                 <code className="text-[var(--text-code-size)] text-[var(--color-text-secondary)] whitespace-pre">
