@@ -6,13 +6,13 @@ Update this file after every meaningful implementation change.
 
 ## Current Phase
 
-- Implementation in progress — Unit 2 complete
+- Implementation in progress — Unit 3 complete
 
 ---
 
 ## Current Goal
 
-- Set up Clerk authentication and protect routes (Unit 2)
+- Implement Generate Page Form UI (Unit 3)
 
 ---
 
@@ -35,16 +35,19 @@ Update this file after every meaningful implementation change.
 - [PLANNING] Produced `ui-context.md` with full color token system, typography scale, and border radius scale
 - [Unit 1] Project Scaffold & Design System — Next.js 16 App Router with TypeScript `strict: true`, Tailwind CSS v4, `/styles/tokens.css` with all CSS custom properties, Space Grotesk + Geist + Geist Mono fonts, root layout with nav header shell, empty `/generate` and `/history` page shells, full folder structure matching architecture.md
 - [Unit 2] Authentication — Set up Clerk, configured `.env.local`, added `<ClerkProvider>` to layout with dark theme, protected routes via `proxy.ts`, added `sign-in`/`sign-up` pages, updated header with Clerk UI.
+- [Unit 3] Generate Page Form UI — Created `types/index.ts`, built UI primitives (TextArea, Select, Button) matching design tokens, implemented `<GenerateForm />` with local state, and integrated it into `/generate` page.
 
 ---
 
 ## In Progress
 
-- Nothing — Unit 2 complete, ready for Unit 3
+- Nothing — Unit 3 complete, ready for Unit 4
 
 ---
 
 ## Next Up
+
+1. Set up MongoDB connection in `/lib/db` — define `usage` and `generations` collection schemas
 
 1. Set up MongoDB connection in `/lib/db` — define `usage` and `generations` collection schemas
 2. Implement `/lib/rate-limit` — quota check and increment logic, keyed on `(userId, date)` UTC
