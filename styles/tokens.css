@@ -1,0 +1,114 @@
+/* ==========================================================================
+   GenUI Studio — Design Tokens
+   Source of truth: context/ui-context.md
+   Imported once in app/globals.css, consumed via var(--token-name).
+   ========================================================================== */
+
+:root {
+  /* ---- Background & Surface ---- */
+  --color-bg-base: #0D0C0B;
+  --color-bg-surface: #141210;
+  --color-bg-surface-raised: #1C1916;
+  --color-bg-surface-overlay: #242018;
+  --color-bg-surface-hover: #201D19;
+  --color-bg-input: #181512;
+
+  /* ---- Border ---- */
+  --color-border-default: #2A2620;
+  --color-border-muted: #1E1B16;
+  --color-border-strong: #3A352E;
+  --color-border-accent: #7A4010;
+
+  /* ---- Text ---- */
+  --color-text-primary: #F2EDE8;
+  --color-text-secondary: #9E9690;
+  --color-text-muted: #5C5751;
+  --color-text-inverse: #0D0C0B;
+  --color-text-accent: #F5820A;
+  --color-text-ai: #A78BFA;
+
+  /* ---- Primary / Orange Accent ---- */
+  --color-accent-default: #F5820A;
+  --color-accent-hover: #FF9A2E;
+  --color-accent-active: #D46E08;
+  --color-accent-muted: #3D2508;
+  --color-accent-emphasis: #FEB56A;
+
+  /* ---- AI / Generation Accent (Violet) ---- */
+  --color-ai-default: #A78BFA;
+  --color-ai-muted: #2D1F5E;
+  --color-ai-emphasis: #C4B5FD;
+
+  /* ---- Semantic / Functional ---- */
+  --color-success-default: #4ADE80;
+  --color-success-muted: #14341F;
+  --color-warning-default: #FBB842;
+  --color-warning-muted: #3A2608;
+  --color-error-default: #F26464;
+  --color-error-muted: #35100F;
+  --color-info-default: #60A5FA;
+  --color-info-muted: #0F2340;
+
+  /* ---- Interactive Primitives ---- */
+  --color-interactive-default: #1C1916;
+  --color-interactive-hover: #252119;
+  --color-interactive-focus-ring: #F5820A;
+  --color-interactive-disabled: #2A2620;
+  --color-interactive-disabled-text: #3D3830;
+
+  /* ---- Border Radius Scale ---- */
+  --radius-none: 0px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 20px;
+  --radius-full: 9999px;
+
+  /* ---- Typography Scale ---- */
+  /* Display */
+  --text-display-size: 2.25rem;
+  --text-display-line-height: 1.15;
+  --text-display-weight: 700;
+
+  /* Heading Large */
+  --text-heading-lg-size: 1.5rem;
+  --text-heading-lg-line-height: 1.25;
+  --text-heading-lg-weight: 600;
+
+  /* Heading Medium */
+  --text-heading-md-size: 1.125rem;
+  --text-heading-md-line-height: 1.35;
+  --text-heading-md-weight: 600;
+
+  /* Heading Small */
+  --text-heading-sm-size: 0.875rem;
+  --text-heading-sm-line-height: 1.4;
+  --text-heading-sm-weight: 600;
+
+  /* Body Large */
+  --text-body-lg-size: 1rem;
+  --text-body-lg-line-height: 1.6;
+  --text-body-lg-weight: 400;
+
+  /* Body Medium */
+  --text-body-md-size: 0.875rem;
+  --text-body-md-line-height: 1.6;
+  --text-body-md-weight: 400;
+
+  /* Body Small */
+  --text-body-sm-size: 0.75rem;
+  --text-body-sm-line-height: 1.5;
+  --text-body-sm-weight: 400;
+
+  /* Code */
+  --text-code-size: 0.8125rem;
+  --text-code-line-height: 1.6;
+  --text-code-weight: 400;
+
+  /* Label */
+  --text-label-size: 0.6875rem;
+  --text-label-line-height: 1.4;
+  --text-label-weight: 600;
+  --text-label-letter-spacing: 0.06em;
+}
